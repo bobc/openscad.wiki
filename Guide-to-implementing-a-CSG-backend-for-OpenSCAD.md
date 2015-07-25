@@ -21,13 +21,27 @@ An OpenSCAD backend must implement the following main features:
 
 # CSGIF layer
 
+Some general purpose classes.
+
 This is comprised of : 
 
 - header file CSGIF.h
 - CSG geometry cache (CSGIF_Cache.[ch])
 - CSG worker thread for tree evaluation (CSGIF_worker[.ch])
 
-## Modules specific to CSG backend.
+## Modules specific to CSG backend
+
+For each backend, an interface specific to the backend is required.
+
+## CSGIF-CGAL interface
+
+## Implementing a new CSG backend
+
+- openscad.pro
+- <backend>.pri
+- <backend>_Renderer
+- <backend>_Utils
+- <backend>_export
 
    
 
